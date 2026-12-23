@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: CHECKOUT
-      uses: actions/checkout@v4
+      uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       with:
         path: rules_erlang
     - name: ASSERT VERSIONS
@@ -34,7 +34,7 @@ jobs:
           https://github.com/${{ github.repository }}/archive/${{ github.ref }}.tar.gz
     - name: CREATE RELEASE
       id: create-release
-      uses: ncipollo/release-action@v1.15.0
+      uses: ncipollo/release-action@cdcc88a9acf3ca41c16c37bb7d21b9ad48560d87 # v1.15.0
       with:
         name: rules_erlang ${{ steps.versions.outputs.version }}
         allowUpdates: true
